@@ -57,7 +57,11 @@ final class Words {
  {"Confirmer","Confirm","Confirmar","Bestätigen"},
  {"Aucun rapport","No reports","Sin informes","Keine Berichte"},
  {"Ouvrir la carte","Open map","Abrir mapa","Karte öffnen"},
- {"Sans photo","No photo","Sin foto","Ohne Foto"}
+ {"Sans photo","No photo","Sin foto","Ohne Foto"},
+ {"Filigrane photo","Photo watermark","Marca de agua","Foto-Wasserzeichen"},
+ {"Adresse recherchée via le service de localisation Android si disponible. Modifiable manuellement.","Address lookup uses the Android location service if available. Editable manually.","Dirección mediante el servicio de ubicación Android si está disponible. Editable manualmente.","Adresssuche über den Android-Standortdienst, falls verfügbar. Manuell änderbar."},
+ {"Adresse / secteur à renseigner","Enter address / area","Indicar dirección / zona","Adresse / Bereich eingeben"},
+ {"Position obtenue","Location found","Ubicación obtenida","Standort ermittelt"}
  };
  static final String[][] CAT={
  {"Dépôt sauvage","Illegal dumping","Vertido ilegal","Illegale Ablagerung"},
