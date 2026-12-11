@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.sync30.intervention'
+ compileSdk 35
+ defaultConfig { applicationId 'com.sync30.intervention'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0.0' }
+ signingConfigs { release {
+  if (System.getenv('SIGNING_FILE')) {
+   storeFile file(System.getenv('SIGNING_FILE'))
+   storePassword System.getenv('SIGNING_PASSWORD')
+   keyAlias System.getenv('SIGNING_ALIAS')
+   keyPassword System.getenv('SIGNING_KEY_PASSWORD')
+  }
+ } }
+ buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+ implementation 'androidx.core:core:1.15.0'
+ implementation 'androidx.exifinterface:exifinterface:1.3.7'
+ implementation 'com.google.mlkit:face-detection:16.1.7'
+ implementation 'com.google.mlkit:image-labeling:17.0.9'
+ implementation 'com.google.mlkit:text-recognition:16.0.1'
+ testImplementation 'junit:junit:4.13.2'
+}
